@@ -13,7 +13,7 @@ The goal of this project is to show an understanding of **core AWS services**, *
 
 ## 🏗 Architecture Overview
 
-![Architecture Diagram](docs/architecture.png)
+![Architecture Diagram](docs/architecture-diagram-.png)
 
 *The database subnets in the diagram are reserved for a future database tier and are not deployed in this project.*
 
